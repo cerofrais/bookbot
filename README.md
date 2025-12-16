@@ -1,2 +1,3 @@
 # bookbot
-part of my boot.dev profile
+
+BookBot is my first [Boot.dev](https://www.boot.dev) project!
